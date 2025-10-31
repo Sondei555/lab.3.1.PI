@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<title>Завдання 1 — Площа ромба</title>
+<script>
+function calcArea() {
+  const d1 = parseFloat(document.getElementById("d1").value);
+  const d2 = parseFloat(document.getElementById("d2").value);
+  if (isNaN(d1) || isNaN(d2)) {
+    document.getElementById("result").value = "Некоректні дані";
+    return;
+  }
+  const area = (d1 * d2) / 2;
+  document.getElementById("result").value = area.toFixed(2);
+}
+</script>
+</head>
+<body>
+<h2>Площа ромба</h2>
+<label>Діагональ 1: <input type="number" id="d1" oninput="calcArea()"></label><br><br>
+<label>Діагональ 2: <input type="number" id="d2" oninput="calcArea()"></label><br><br>
+<label>Площа: <input type="text" id="result" readonly></label>
+</body>
+</html>
